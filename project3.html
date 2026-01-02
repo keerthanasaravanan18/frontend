@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>The 46-Tag Student Entry Form</title>
+    <style>
+        /* Basic CSS just to make it readable, using standard tags as selectors */
+        body { font-family: sans-serif; margin: 20px; line-height: 1.6; background-color: #f4f4f4; }
+        header, footer, nav, main, section, aside { 
+            background: white; padding: 15px; margin-bottom: 10px; border: 1px solid #ccc; 
+        }
+        table { width: 100%; border-collapse: collapse; margin: 10px 0; }
+        th, td { border: 1px solid #ddd; padding: 8px; text-align: left; }
+        th { background-color: #eee; }
+        fieldset { margin-bottom: 20px; padding: 15px; }
+        .tag-label { color: red; font-size: 0.8em; font-weight: bold; font-family: monospace; }
+    </style>
+</head>
+<body>
+
+    <header>
+        <nav>
+            <a href="#">Home</a> | <a href="#">About</a> | <a href="#">Help</a> <span class="tag-label">&lt;nav&gt; &lt;a&gt;</span>
+        </nav>
+        <h1>Student Portal <span class="tag-label">&lt;h1&gt;</span></h1>
+        <p>Please fill out the form below. <span class="tag-label">&lt;p&gt;</span></p>
+    </header>
+
+    <main>
+        <section>
+            <h2>Admission Form <span class="tag-label">&lt;h2&gt;</span></h2>
+            
+            <form id="studentForm">
+                <span class="tag-label">&lt;form&gt;</span>
+
+                <fieldset>
+                    <legend>Personal Information <span class="tag-label">&lt;legend&gt;</span></legend>
+                    
+                    <label for="fname">First Name:</label>
+                    <input type="text" id="fname" name="fname" required> 
+                    <span class="tag-label">&lt;input type="text"&gt;</span>
+                    <br><br>
+
+                    <label for="pass">Create Password:</label>
+                    <input type="password" id="pass" name="pass"> 
+                    <span class="tag-label">&lt;input type="password"&gt;</span>
+                    <br><br>
+
+                    <label for="email">Email:</label>
+                    <input type="email" id="email" name="email"> 
+                    <span class="tag-label">&lt;input type="email"&gt;</span>
+                    <br><br>
+
+                    <label for="age">Age:</label>
+                    <input type="number" id="age" name="age" min="10"> 
+                    <span class="tag-label">&lt;input type="number"&gt;</span>
+                </fieldset>
+
+                <fieldset>
+                    <legend>Course Selection</legend>
+                    
+                    <label>Select Faculty:</label>
+                    <select name="faculty">
+                        <span class="tag-label">&lt;select&gt;</span>
+                        <optgroup label="Science">
+                            <span class="tag-label">&lt;optgroup&gt;</span>
+                            <option value="physics">Physics</option>
+                            <option value="chem">Chemistry</option>
+                        </optgroup>
+                        <optgroup label="Arts">
+                            <option value="history">History</option>
+                            <option value="geo">Geography</option>
+                        </optgroup>
+                    </select>
+                    <br><br>
+
+                    <label for="city">Campus Location:</label>
+                    <input list="city-list" id="city" name="city">
+                    <datalist id="city-list">
+                        <span class="tag-label">&lt;datalist&gt;</span>
+                        <option value="New York">
+                        <option value="London">
+                        <option value="Tokyo">
+                    </datalist>
+                </fieldset>
+
+                <fieldset>
+                    <legend>Interactions</legend>
+                    
+                    <label>Gender:</label>
+                    <input type="radio" id="m" name="gen" value="m"> <label for="m">Male</label>
+                    <input type="radio" id="f" name="gen" value="f"> <label for="f">Female</label>
+                    <span class="tag-label">&lt;input type="radio"&gt;</span>
+                    <br><br>
+
+                    <label>Hobbies:</label>
+                    <input type="checkbox" id="h1" name="h" value="coding"> <label for="h1">Coding</label>
+                    <input type="checkbox" id="h2" name="h" value="sports"> <label for="h2">Sports</label>
+                    <span class="tag-label">&lt;input type="checkbox"&gt;</span>
+                    <br><br>
+
+                    <label for="points">Interest Level:</label>
+                    <input type="range" id="points" name="points" min="0" max="10">
+                    <span class="tag-label">&lt;input type="range"&gt;</span>
+                    <br><br>
+
+                    <label for="color">Theme Color:</label>
+                    <input type="color" id="color" name="color">
+                    <span class="tag-label">&lt;input type="color"&gt;</span>
+                </fieldset>
+
+                <fieldset>
+                    <legend>Dates & Files</legend>
+                    <label>Joining Date:</label>
+                    <input type="date" name="join"> <span class="tag-label">&lt;input type="date"&gt;</span>
+                    <br><br>
+                    
+                    <label>Arrival Time:</label>
+                    <input type="time" name="time"> <span class="tag-label">&lt;input type="time"&gt;</span>
+                    <br><br>
+
+                    <label>Upload Photo:</label>
+                    <input type="file" name="pic"> <span class="tag-label">&lt;input type="file"&gt;</span>
+                </fieldset>
+
+                <label for="bio">Biography:</label><br>
+                <textarea id="bio" name="bio" rows="4" cols="50"></textarea>
+                <span class="tag-label">&lt;textarea&gt;</span>
+                <br><br>
+
+                <input type="hidden" name="id" value="12345">
+                <span class="tag-label">&lt;input type="hidden"&gt;</span>
+
+                <button type="submit">Submit Data</button>
+                <input type="reset" value="Reset Form">
+                <span class="tag-label">&lt;button&gt; &lt;input type="reset"&gt;</span>
+            </form>
+        </section>
+
+        <hr> <span class="tag-label">&lt;hr&gt;</span>
+
+        <aside>
+            <h3>Quick Links <span class="tag-label">&lt;aside&gt;</span></h3>
+            <ul>
+                <li>Requirement 1</li>
+                <li>Requirement 2</li>
+            </ul>
+            <span class="tag-label">&lt;ul&gt; &lt;li&gt;</span>
+        </aside>
+
+        <section>
+            <h3>Fee Structure</h3>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Course</th>
+                        <th>Fee</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Web Dev</td>
+                        <td>$500</td>
+                    </tr>
+                </tbody>
+            </table>
+            <span class="tag-label">&lt;table&gt; &lt;thead&gt; &lt;tbody&gt; &lt;tr&gt; &lt;th&gt; &lt;td&gt;</span>
+        </section>
+
+        <details>
+            <summary>Click to read terms</summary>
+            <p>I agree to <b>Terms</b>, <i>Privacy</i>, and <u>Rules</u>.</p>
+            <span class="tag-label">&lt;details&gt; &lt;summary&gt; &lt;b&gt; &lt;i&gt; &lt;u&gt;</span>
+        </details>
+
+    </main>
+
+    <footer>
+        <p>Copyright 2024 - Student Systems</p>
+        <span class="tag-label">&lt;footer&gt;</span>
+    </footer>
+
+    <script>
+        console.log("Form script loaded");
+        <span class="tag-label">&lt;script&gt;</span>
+    </script>
+</body>
+</html>
